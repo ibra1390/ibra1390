@@ -2,16 +2,16 @@
 
 Hello, GitHub! 👋  
 
-I'm **Ibraim Gonzalez**, a Software Development student at **Brigham Young University–Idaho** with a background in **industrial engineering and project management**. I’m passionate about building **web and database applications**, solving problems through technology, and contributing to impactful projects.  
+I'm **Ibraim Gonzalez**, a Software Development student at **Brigham Young University–Idaho** with a background in **industrial engineering and project management**.  
+I’m passionate about building **web and database applications**, solving problems through technology, and contributing to impactful projects.  
 
 ---
 
 ## 🌟 About Me  
 
 - 🎓 Currently studying **Software Development (B.S.)** at BYU–Idaho  
-- 💼 Former **Projects Purchaser at Volkswagen of Mexico** (5 years of experience in project coordination & supplier management)  
 - 🌎 Experience in **education** and **international leadership roles**  
-- 🚀 Interested in **full-stack web development**, **databases**, and **process optimization**  
+- 🚀 Interested in **full-stack web development**, **databases**, and **process automation**  
 - 📚 I enjoy **exercising, reading, listening to music, and learning languages**  
 
 ---
@@ -33,7 +33,7 @@ I'm **Ibraim Gonzalez**, a Software Development student at **Brigham Young Unive
 
 ## 📂 Featured Projects  
 
-- 🔗 [**GitHub Portfolio**](https://github.com/ibra1390) – Explore all my repositories.  
+- 🌐 [**GitHub Portfolio**](https://github.com/ibra1390) – Explore all my repositories.  
 - 💻 **Web Development Projects** – Responsive apps built with **HTML, CSS, JavaScript**.  
 - 🐍 **Python Scripts** – Automations and problem-solving exercises.  
 - 🛢️ **Database Projects** – SQL-based projects with REST API integration.  
@@ -53,3 +53,4 @@ I'm **Ibraim Gonzalez**, a Software Development student at **Brigham Young Unive
 [![](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ibra1390)  
 
 ---
+Feel free to explore my repositories and don't hesitate to reach out. Happy coding! 🚀
